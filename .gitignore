@@ -1,0 +1,19 @@
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Arquivos de dados pesados (NÃO ENVIAR PARA O GITHUB)
+data/
+*.npy
+
+# Modelos treinados pesados
+*.keras
+*.h5
+*.tflite
+
+# Logs e arquivos de sistema
+.DS_Store
+*.log

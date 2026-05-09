@@ -1,0 +1,10 @@
+opencv-python
+mediapipe==0.10.14
+pyside6
+pyserial
+numpy
+huggingface_hub
+pandas
+tqdm
+tensorflow
+scikit-learn
